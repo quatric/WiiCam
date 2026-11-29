@@ -66,3 +66,11 @@ WiiCam isn't affiliated with Nintendo, Fontworks, Ubisoft, or Guillemot.
 ---
 
 *This project was made with AI assistance. For more information, see [my AI usage statement](https://github.com/cmyksoda/cmyksoda/blob/main/AI_USAGE.md).*
+
+
+---
+
+## Contact
+
+- Email: quatricsoftware@gmail.com
+- Discord: https://discord.gg/GDsUqK498S
